@@ -8,7 +8,7 @@ Welcome to the official wiki for **Survival+**, a modpack designed to deliver a 
 - **Optimized Gameplay**: Carefully tweaked mod configurations for the best balance between performance and visuals.
 - **Low-End Device Friendly**: Designed to run smoothly on low-end systems with recommended settings.
 - **Customizable Experience**: High-end users can tweak settings for enhanced graphics and visual effects.
-- **Community Support**: Join our [MineVerse Discord](https://discord.gg/uuSYkzahBj) to connect with other players and get support.
+- **Community Support**: Join our [𝕁𝕦𝕤𝕥𝕂𝕣𝕚𝕥𝕙](https://discord.krithiv.dev) to connect with other players and get support.
 
 ---
 
@@ -43,11 +43,11 @@ Survival+ is crafted with a focus on:
 ## Contributions and Support
 We welcome contributions and feedback from the community! Here’s how you can get involved:
 - **Bug Reports**: Found a bug? Report it on [GitHub Issues](https://github.com/Krithiv-7/SurvivalPlus/issues).
-- **Suggestions**: Have a feature or mod idea? Share it on the [MineVerse Discord](https://discord.gg/uuSYkzahBj).
+- **Suggestions**: Have a feature or mod idea? Share it on the [𝕁𝕦𝕤𝕥𝕂𝕣𝕚𝕥𝕙](https://discord.krithiv.dev).
 - **Code Contributions**: Want to contribute? Fork the repository, make your changes, and submit a pull request on GitHub.
 
 For support, feel free to:
-- Join the [MineVerse Discord](https://discord.gg/uuSYkzahBj) for community help.
+- Join the [𝕁𝕦𝕤𝕥𝕂𝕣𝕚𝕥𝕙](https://discord.krithiv.dev) for community help.
 - Check out our [Troubleshooting](./Troubleshooting) page for common issues and solutions.
 
 ---
